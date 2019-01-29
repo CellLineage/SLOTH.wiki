@@ -25,7 +25,7 @@ Comparison among the different DNA seqeuencing platform
 | Ilumina(X10)   | 99.9%    | 3T            | 300bp         | <3d          | 0.05                 | No     |
 | PacBio(Sequel) | 85%      | 0.5M          | ~30kb         | ~24h         | 0.5                  | No     |
 
-Sanger sequencing can achieve very high accuracy ($Q\geq50$) and long read ($L\geq800$).
+Sanger sequencing can achieve very high accuracy (Q≥50) and long read (L≥800).
 Cause each read is amplified before loading into the chip,
 sequencing runs can be perform on the same read repeatly to accomplish any length,
 which preverse the linkage information of the whole read.
@@ -42,8 +42,8 @@ The the short board of this platform is the high error rate.
 ### Why/How to Barcode the sample?
 
 The SMRT sequencing library is in circular form and seperated into different wells (**ZMWs**).
-For a given sequencing length $L_{sequencing}$ (eg. 30kb) over a certain read length $L_{read}$ (eg. 3kb),
-there are $\frac{L_{sequencing}}{L_{read}}$ (30kb/3kb=10) passes for this molecule.
+For a given sequencing length <img src="https://latex.codecogs.com/gif.latex?L_{sequencing}" title="L_{sequencing}"/> (eg. 30kb) over a certain read length <img src="https://latex.codecogs.com/gif.latex?L_{read}" title="L_{read}"/> (eg. 3kb),
+there are <img src="https://latex.codecogs.com/gif.latex?\frac{L_{sequencing}}{L_{read}}" title="\frac{L_{sequencing}}{L_{read}}"/> (30kb/3kb=10) passes for this molecule.
 Sequencing data can be calibrated by the passes of same molecule.
 
 However, even though **within ZMW calibration**, the accuracy just reach ...
